@@ -1,0 +1,130 @@
+* {
+        margin: 0;
+            padding: 0;
+                box-sizing: border-box;
+                }
+
+                body {
+                    font-family: 'Arial', sans-serif;
+                        display: flex;
+                            justify-content: center;
+                                align-items: center;
+                                    min-height: 100vh;
+                                        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                                        }
+
+                                        .container {
+                                            text-align: center;
+                                                background: rgba(0, 0, 0, 0.8);
+                                                    padding: 30px;
+                                                        border-radius: 15px;
+                                                            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+                                                            }
+
+                                                            h1 {
+                                                                color: #00ff88;
+                                                                    font-size: 3em;
+                                                                        margin-bottom: 20px;
+                                                                            text-shadow: 0 0 10px #00ff88;
+                                                                                letter-spacing: 3px;
+                                                                                }
+
+                                                                                .scoreboard {
+                                                                                    display: flex;
+                                                                                        justify-content: space-around;
+                                                                                            margin-bottom: 30px;
+                                                                                                gap: 40px;
+                                                                                                }
+
+                                                                                                .score {
+                                                                                                    background: rgba(0, 255, 136, 0.1);
+                                                                                                        padding: 20px 40px;
+                                                                                                            border-radius: 10px;
+                                                                                                                border: 2px solid #00ff88;
+                                                                                                                }
+
+                                                                                                                .score h2 {
+                                                                                                                    color: #00ff88;
+                                                                                                                        font-size: 1.2em;
+                                                                                                                            margin-bottom: 10px;
+                                                                                                                            }
+
+                                                                                                                            .score p {
+                                                                                                                                color: #ffffff;
+                                                                                                                                    font-size: 2.5em;
+                                                                                                                                        font-weight: bold;
+                                                                                                                                        }
+
+                                                                                                                                        .game-container {
+                                                                                                                                            margin: 30px 0;
+                                                                                                                                                border: 3px solid #00ff88;
+                                                                                                                                                    border-radius: 10px;
+                                                                                                                                                        box-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+                                                                                                                                                            overflow: hidden;
+                                                                                                                                                                display: inline-block;
+                                                                                                                                                                }
+
+                                                                                                                                                                canvas {
+                                                                                                                                                                    display: block;
+                                                                                                                                                                        background: #000;
+                                                                                                                                                                            width: 100%;
+                                                                                                                                                                                height: auto;
+                                                                                                                                                                                }
+
+                                                                                                                                                                                .controls {
+                                                                                                                                                                                    margin-top: 30px;
+                                                                                                                                                                                        color: #ffffff;
+                                                                                                                                                                                            font-size: 0.95em;
+                                                                                                                                                                                            }
+
+                                                                                                                                                                                            .controls p {
+                                                                                                                                                                                                margin-bottom: 15px;
+                                                                                                                                                                                                    color: #00ff88;
+                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                    .btn {
+                                                                                                                                                                                                        background: #00ff88;
+                                                                                                                                                                                                            color: #000;
+                                                                                                                                                                                                                border: none;
+                                                                                                                                                                                                                    padding: 12px 30px;
+                                                                                                                                                                                                                        margin: 0 10px;
+                                                                                                                                                                                                                            font-size: 1em;
+                                                                                                                                                                                                                                font-weight: bold;
+                                                                                                                                                                                                                                    border-radius: 5px;
+                                                                                                                                                                                                                                        cursor: pointer;
+                                                                                                                                                                                                                                            transition: all 0.3s ease;
+                                                                                                                                                                                                                                                text-transform: uppercase;
+                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                .btn:hover {
+                                                                                                                                                                                                                                                    background: #00dd77;
+                                                                                                                                                                                                                                                        transform: scale(1.05);
+                                                                                                                                                                                                                                                            box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                            .btn:active {
+                                                                                                                                                                                                                                                                transform: scale(0.98);
+                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                @media (max-width: 768px) {
+                                                                                                                                                                                                                                                                    .container {
+                                                                                                                                                                                                                                                                            padding: 20px;
+                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                    h1 {
+                                                                                                                                                                                                                                                                                            font-size: 2em;
+                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                    .scoreboard {
+                                                                                                                                                                                                                                                                                                            flex-direction: column;
+                                                                                                                                                                                                                                                                                                                    gap: 15px;
+                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                            .score {
+                                                                                                                                                                                                                                                                                                                                    padding: 15px 30px;
+                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                            .controls p {
+                                                                                                                                                                                                                                                                                                                                                    font-size: 0.85em;
+                                                                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                                                                        }
